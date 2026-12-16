@@ -108,8 +108,8 @@ VinaDockX keeps your workspace highly organized. Every time you run a pipeline, 
 **Example Output Structure:**
 ```text
 Your_Output_Folder/
-└── TargetProtein_VinaDockX_29032026-1430/
-    ├── TargetProtein_VinaDockX-Log_29032026-1430.txt  <-- Master Log of the entire run
+└── TargetProtein_VinaDockX_DDMMYYYY-HHMM/
+    ├── TargetProtein_VinaDockX-Log_DDMMYYYY-HHMM.txt  <-- Master Log of the entire run
     ├── 1 Interacting Residues - InterResFi/           <-- .txt files of extracted residues
     ├── 2 Grid & Config - GridConfigGen/               <-- Vina config.txt files
     ├── 3 Grid Visualizer - GridViz/                   <-- Grid visualization files
